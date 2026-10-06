@@ -1,0 +1,21 @@
+name: enf
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - scikit-learn
+  - jupyter
+  - librosa
+  - soundfile
+  - h5py
+  # Added in later phases:
+  #   pip install opencv-python      (optical channel)
+  #   pytorch + torchaudio           (model training - install via pytorch.org
+  #                                   selector to match the GPU CUDA version)
+
+# To reproduce this environment if ever needed (backup), after activating run:
+#   conda env export --no-builds > environment.lock.yml

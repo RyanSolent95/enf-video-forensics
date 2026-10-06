@@ -1,0 +1,32 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Editor / OS ----
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ---- Internal working docs (not for the public repo) ----
+PROJECT_STATE.md
+*_backup_*.py
+
+# ---- Large derived data (regenerates from the source videos) ----
+cache/
+
+# ---- Heavy / derived outputs ----
+# Keep: result tables, logs, the confound CSVs, and the key model weights.
+# Drop: raw captures, regenerable figures, decode caches, demo arrays.
+outputs/enf_recordings/
+outputs/figures/
+outputs/nb19_cache/
+outputs/nb17_cache/*.npy
+outputs/*.npz
+
+# Model checkpoints: ignore all, then keep the three the papers rely on.
+outputs/*.pt
+!outputs/enf_audio_detector_best.pt
+!outputs/enf_optical_detector_best.pt
+!outputs/enf_optical_comb_full.pt

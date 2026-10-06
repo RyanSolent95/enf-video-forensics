@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the papers below."
+title: "ENF Video Forensics"
+authors:
+  - family-names: Wyton
+    given-names: Ryan
+  - family-names: Rehman
+    given-names: Bacha
+license: Apache-2.0
+repository-code: "https://github.com/RyanSolent95/enf-video-forensics"
+preferred-citation:
+  type: article
+  title: "Frame Rate, Not the Grid: A Confound in Single-Clip Optical ENF Video Forensics"
+  authors:
+    - family-names: Wyton
+      given-names: Ryan
+    - family-names: Rehman
+      given-names: Bacha
+  year: 2026
+  journal: "arXiv preprint"
+  notes: "arXiv:XXXX.XXXXX (to be added); submitted to IEEE Signal Processing Letters"

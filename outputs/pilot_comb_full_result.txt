@@ -1,0 +1,21 @@
+analysing model: enf_optical_comb_full.pt
+==========================================================================
+CONTROLLED SYNTHETIC before/after  (N=40 each; the core hypothesis test)
+
+  input = pure comb:
+    OLD 6-class labels: {'genuine': 40}
+    NEW 7-class labels: {'comb': 40}
+
+  input = genuine (50/60 + comb):
+    OLD 6-class labels: {'genuine': 22, 'flat': 15, 'cross_regional': 3}
+    NEW 7-class labels: {'cross_regional': 16, 'genuine': 12, 'flat': 9, 'splice': 2, 'phase_discontinuity': 1}
+
+  input = genuine 50 Hz + comb:
+    OLD 6-class labels: {'genuine': 28, 'cross_regional': 12}
+    NEW 7-class labels: {'genuine': 29, 'cross_regional': 7, 'flat': 4}
+
+==========================================================================
+REAL EV-ENFD per-clip (detector reconstruction tro=0.0197)
+  drift = std(Hz) of the 100 Hz line (genuine ENF ~0.01-0.05 smooth; comb ~0 flat; noise high)
+
+  clip                        100prom  120prom drift100 |            OLD |          NEW

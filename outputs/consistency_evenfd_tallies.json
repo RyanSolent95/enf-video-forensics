@@ -1,0 +1,11 @@
+{
+ "true": {
+  "consistent": 22,
+  "cannot assess": 50,
+  "consistent, weakly predicted": 19
+ },
+ "false": {
+  "inconsistent": 41,
+  "cannot assess": 50
+ }
+}

@@ -1,0 +1,639 @@
+{
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-08-17 20_10_20.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 599.0666666666667,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-08-17 20_24_37.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 596.1666666666666,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-08-18 10_11_58.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 612.6,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-08-19 20_45_43.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 730.2666666666667,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-11 19_55_12.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 372.4,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-12 21_19_18.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 311.56666666666666,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-12 21_26_44.mp4": {
+"cat": "Static Scenes",
+"fps": 30.002530012992473,
+"dur": 262.8445,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-14 19_40_50.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 237.46666666666667,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-14 19_48_00.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 199.66666666666666,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-14 20_05_30.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 302.8,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-14 20_19_15.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 229.33333333333334,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-14 20_25_12.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 304.1666666666667,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-18 12_47_15.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 310.6,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\logitch\\2022-10-18 13_14_56.mp4": {
+"cat": "Static Scenes",
+"fps": 30.0,
+"dur": 303.76666666666665,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20220817_201023.mp4": {
+"cat": "Static Scenes",
+"fps": 30.04627291573226,
+"dur": 604.0682666666667,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20220817_202441.mp4": {
+"cat": "Static Scenes",
+"fps": 30.04716815983631,
+"dur": 609.6414777777778,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20220818_101202.mp4": {
+"cat": "Static Scenes",
+"fps": 30.047153184284582,
+"dur": 615.2995555555556,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20220819_204547.mp4": {
+"cat": "Static Scenes",
+"fps": 30.046882899424805,
+"dur": 738.9119222222222,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221011_195516.mp4": {
+"cat": "Static Scenes",
+"fps": 17.179175231782523,
+"dur": 376.0948888888889,
+"present": null,
+"grid": null
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221014_194055.mp4": {
+"cat": "Static Scenes",
+"fps": 30.04881838552246,
+"dur": 304.57104444444445,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221014_194804.mp4": {
+"cat": "Static Scenes",
+"fps": 30.050528081498587,
+"dur": 201.2610222222222,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221014_195323.mp4": {
+"cat": "Static Scenes",
+"fps": 30.050421257566832,
+"dur": 203.62443333333331,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221014_200535.mp4": {
+"cat": "Static Scenes",
+"fps": 30.048862709444375,
+"dur": 305.23617777777775,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221014_201922.mp4": {
+"cat": "Static Scenes",
+"fps": 30.045565160767577,
+"dur": 308.29841111111114,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221014_202517.mp4": {
+"cat": "Static Scenes",
+"fps": 30.045526582048996,
+"dur": 307.30032222222223,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Static Scenes\\phone\\VID_20221018_131500.mp4": {
+"cat": "Static Scenes",
+"fps": 30.04894771862866,
+"dur": 306.0340111111111,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-08-18 20_04_03.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 304.23333333333335,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-08-18 21_01_23.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 611.5333333333333,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-08-19 20_17_22.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 710.4,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-08-19 20_34_02.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 638.7333333333333,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-08-19 21_05_43.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 604.1666666666666,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-09-07 20_21_16.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 526.9666666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-09-07 20_43_09.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 362.76666666666665,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-09-07 21_01_39.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 361.8,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-09-07 21_08_44.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 363.8666666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-11 20_09_43.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 310.8,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-11 20_20_10.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 308.8,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-11 20_31_48.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 369.56666666666666,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-11 20_38_53.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 147.26666666666668,
+"present": false,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-11 20_41_56.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 300.6666666666667,
+"present": false,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-11 20_47_50.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 442.93333333333334,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-12 20_47_50.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 201.26666666666668,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-13 19_31_09.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 151.93333333333334,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-13 19_37_17.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 160.36666666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-14 19_25_47.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 257.4,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-14 20_11_17.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 303.7,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-18 12_53_04.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 302.2,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-18 13_07_23.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 302.2,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-10-18 13_20_26.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 305.0,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-11-02 13_01_41.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 154.56666666666666,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\logitch\\2022-11-02 13_05_41.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.0,
+"dur": 237.66666666666666,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220818_200410.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04727871073252,
+"dur": 607.2430111111111,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220818_210129.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04555812779082,
+"dur": 613.8677777777777,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220819_201726.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04694476015673,
+"dur": 713.5833666666667,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220819_203408.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.045729361506552,
+"dur": 642.6870111111111,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220819_210548.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04746447168439,
+"dur": 607.6053444444444,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220907_202119.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.03990545353993,
+"dur": 530.1614555555556,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220907_204313.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04822094640647,
+"dur": 370.90382222222223,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220907_210146.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.048244201050423,
+"dur": 367.24275555555556,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20220907_210847.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04790204440256,
+"dur": 426.1196,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221011_202014.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 15.022780263286581,
+"dur": 314.92173333333335,
+"present": null,
+"grid": null
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221011_203153.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 15.02277642613618,
+"dur": 390.07436666666666,
+"present": null,
+"grid": null
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221011_203857.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 15.029361757508239,
+"dur": 151.37036666666668,
+"present": null,
+"grid": null
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221011_204159.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 15.022785258079727,
+"dur": 309.3301222222222,
+"present": null,
+"grid": null
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221011_204755.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 15.022772182361095,
+"dur": 458.63705555555555,
+"present": null,
+"grid": null
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221012_204756.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.045717379278837,
+"dur": 315.45261111111114,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221013_193110.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.045556934006832,
+"dur": 307.0004666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221013_193719.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.045548650672707,
+"dur": 309.1639333333333,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221014_192549.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.045546636229634,
+"dur": 311.1609222222222,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221014_201122.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.048846079547467,
+"dur": 306.8004666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221018_125307.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.045612723663822,
+"dur": 306.2011111111111,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221018_130727.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.04881789248736,
+"dur": 306.0353333333333,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221102_130144.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.050881034964736,
+"dur": 192.5733888888889,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Dynamic Scenes\\phone\\VID_20221102_130545.mp4": {
+"cat": "Dynamic Scenes",
+"fps": 30.049387514067085,
+"dur": 258.1084222222222,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-08-18 19_37_53.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 300.03333333333336,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-08-18 19_51_03.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 305.4,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 19_44_30.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 162.23333333333332,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 19_59_12.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 155.16666666666666,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 20_14_27.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 159.8,
+"present": false,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 20_26_30.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 156.36666666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 20_34_21.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 154.2,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 20_40_34.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 155.23333333333332,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-12 20_57_55.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 161.36666666666667,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\logitch\\2022-10-18 13_26_37.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.0,
+"dur": 304.73333333333335,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20220818_193758.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.04718739909516,
+"dur": 603.0847333333334,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20220818_195107.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.047156415678288,
+"dur": 614.2677777777777,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20221012_194437.mp4": {
+"cat": "Extreme Lighting",
+"fps": 29.94108453398732,
+"dur": 324.47054444444444,
+"present": true,
+"grid": 60
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20221012_195919.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.04588027217494,
+"dur": 308.2951777777778,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20221012_201434.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.048668826225516,
+"dur": 317.45166666666665,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20221012_204041.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.045556037544394,
+"dur": 308.93087777777777,
+"present": true,
+"grid": 50
+},
+"C:/Dissertation_Datasets/Datasets/EV-ENFD/EV-ENFD/Extreme Lighting\\phone\\VID_20221018_132641.mp4": {
+"cat": "Extreme Lighting",
+"fps": 30.048786366527406,
+"dur": 306.83435555555553,
+"present": true,
+"grid": 50
+}
+}

@@ -1,0 +1,59 @@
+CONTROLLED-SYNTHESIS PROOF OF THE FRAME-RATE CONFOUND
+======================================================================
+naive  = grid read by the survey rule (more prominent of 100/120)
+recon  = reconstruction-geometry (T_ro) call; 'reject' = no real line
+        (contrast threshold 1.8; seed-0 geometry sweep)
+
+CASE grid50  (true grid = 50)
+      fps naive(maj)  naive matches truth   recon
+   23.000         50                  yes      50
+   24.000         50                  yes      50
+   25.000         50                  yes      50
+   27.000         50                  yes      50
+   29.970         50                  yes      50
+   30.000         50                  yes      50
+   32.000         50                  yes      50
+   37.000         50                  yes      50
+   45.000         50                  yes  reject
+   50.000         50                  yes      60
+
+CASE grid60  (true grid = 60)
+      fps naive(maj)  naive matches truth   recon
+   23.000         60                  yes      60
+   24.000         60                  yes      60
+   25.000         60                  yes      60
+   27.000         60                  yes      60
+   29.970         60                  yes      60
+   30.000         60                  yes      60
+   32.000         60                  yes      60
+   37.000         60                  yes      60
+   45.000         60                  yes      60
+   50.000         60                  yes      60
+
+CASE nogrid  (true grid = none)
+      fps naive(maj)  naive matches truth   recon
+   23.000         60      no grid present      60
+   24.000         60      no grid present      60
+   25.000         50      no grid present      50
+   27.000         50      no grid present      60
+   29.970         60      no grid present      50
+   30.000         60      no grid present      60
+   32.000         60      no grid present      50
+   37.000         60      no grid present      60
+   45.000         60      no grid present      50
+   50.000         50      no grid present      50
+
+CASE grid50+comb  (true grid = 50)
+      fps naive(maj)  naive matches truth   recon
+   23.000         50                  yes      60
+   24.000         50                  yes      60
+   25.000         50                  yes      50
+   27.000         50                  yes      60
+   29.970         50                  yes      60
+   30.000         50                  yes      60
+   32.000         50                  yes      60
+   37.000         50                  yes      60
+   45.000         50                  yes      60
+   50.000         50                  yes      50
+
+NAIVE grid wrong at 0/30 (fps,grid) points where a real grid was present.

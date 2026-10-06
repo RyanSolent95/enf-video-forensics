@@ -1,0 +1,26 @@
+ground truth loaded for 11 videos
+
+video                 fps  true Tro true frac |  corr@true  best corr corr frac | proxy frac proxy err
+------------------------------------------------------------------------------------------------------
+iPhoneVideo0        30.00   0.01980     0.594 |      0.792      0.927     0.409 |      0.599     0.005
+iPhoneVideo10       below fps envelope, skipped
+iPhoneVideo11       28.00   0.01260     0.353 |      0.986      0.995     0.250 |      0.409     0.056
+iPhoneVideo12       23.00   0.01260     0.290 |      0.964      0.966     0.409 |      0.250     0.040
+iPhoneVideo14       28.00   0.01260     0.353 |      0.983      0.983     0.345 |      0.377     0.024
+iPhoneVideo15       23.01   0.01260     0.290 |      0.994      0.998     0.345 |      0.282     0.008
+iPhoneVideo1        28.00   0.01980     0.554 |      0.993      0.997     0.599 |      0.536     0.019
+iPhoneVideo3        23.01   0.01980     0.456 |      0.963      0.963     0.440 |      0.504     0.048
+iPhoneVideo5        below fps envelope, skipped
+iPhoneVideo6        28.00   0.01980     0.554 |      0.888      0.973     0.504 |      0.694     0.140
+iPhoneVideo8        23.01   0.01980     0.456 |      0.980      0.992     0.472 |      0.472     0.017
+
+==============================================================================
+VERDICT
+==============================================================================
+  correlation with the power reference AT THE TRUE T_ro : median 0.980
+  best correlation anywhere in the sweep                : median 0.983
+  |argmax(corr) - true|  in frame fractions             : median 0.051
+  |argmax(proxy) - true| in frame fractions             : median 0.024
+
+  The sweep is a usable ESTIMATOR only if argmax(corr) lands near the true
+  T_ro.  It is usable WITHOUT a reference only if argmax(proxy) does too.

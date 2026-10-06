@@ -1,0 +1,23 @@
+claim,statistic,value,ci,p,n,note
+Audio detector vs naive (genuine/manip.),accuracy,99.00%,"[97.8, 99.5]%",-,600,
+Audio naive baseline (genuine/manip.),accuracy,63.00%,"[59.1, 66.8]%",-,600,
+H1 audio: detector > naive,McNemar exact,+36.0pp,disc 218/2,2.89E-62,600,b01 = naive wrong & detector right; b10 = the reverse
+Optical detector (genuine/manip.),accuracy,89.40%,"[85.8, 92.2]%",-,360,
+Optical naive baseline (genuine/manip.),accuracy,52.50%,"[47.3, 57.6]%",-,360,
+H1 optical: detector > naive,McNemar exact,+36.9pp,disc 149/16,3.25E-28,360,
+Held-out real MAST accepted as genuine,proportion,92.90%,"[89.0, 95.5]%",-,240,
+"Held-out real MAST, naive baseline",proportion,52.90%,"[46.6, 59.1]%",-,240,
+Held-out real Choi accepted as genuine,proportion,100.00%,"[91.2, 100.0]%",-,40,the interval is what 100% on a small n really means
+"Held-out real Choi, naive baseline",proportion,15.00%,"[7.1, 29.1]%",-,40,
+H2 flat averaging accuracy,accuracy,47.80%,"[37.8, 58.0]%",-,90,
+H2 two-axis routing accuracy,accuracy,47.80%,"[37.8, 58.0]%",-,90,
+H2: routing vs flat (accuracy),McNemar exact,+0.0pp,disc 20/20,1,90,
+"H2 FAR, flat averaging",proportion,46.70%,"[30.2, 63.9]%",-,30,
+"H2 FAR, two-axis routing",proportion,30.00%,"[16.7, 47.9]%",-,30,
+H2: routing lowers FAR,McNemar exact,-16.7pp,disc 9/4,0.267,30,if p > 0.05 the FAR advantage is not established at this n; report honestly
+Flicker prominence separates real vs AI,AUC,0.509,"[0.469, 0.549]",0.688,804,"0.5 = no separation; this is the discovery, a negative result"
+Grid fingerprint: StepVideo vs Kling,Fisher exact,100/100 vs 0/100 at 50Hz,-,2.21E-59,200,
+Grid fingerprint: StepVideo vs Sora,Fisher exact,100/100 vs 1/100 at 50Hz,-,2.23E-57,200,
+Grid fingerprint: StepVideo vs HunyuanVideo,Fisher exact,100/100 vs 2/100 at 50Hz,-,1.14E-55,200,
+Grid fingerprint: StepVideo vs Veo3,Fisher exact,100/100 vs 4/86 at 50Hz,-,1.36E-48,186,
+"Authentication, all recordings, blind match",AUC,0.774,"[0.684, 0.856]",-,40,"conservative: all 40 recordings incl. non-extracting; bootstrap over recordings, not the 1600 pairs"

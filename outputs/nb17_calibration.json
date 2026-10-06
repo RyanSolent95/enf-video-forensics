@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "spatial": 0.23,
+    "rppg": 0.01,
+    "lipsync": 0.02,
+    "metadata": 0.0
+  },
+  "threshold": 0.3
+}
