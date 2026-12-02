@@ -11,11 +11,9 @@ This repository accompanies two papers by **Ryan Wyton and Bacha Rehman**
 (Southampton Solent University):
 
 - **Paper A: framework.** *An Agentic ENF Framework for Forensic Video
-  Authentication Against Generative AI.* In preparation for *IEEE Transactions on
-  Information Forensics and Security* (TIFS). arXiv: _to appear_.
+  Authentication Against Generative AI.* Preprint: arXiv:2610.22440.
 - **Paper B: letter.** *Frame Rate, Not the Grid: A Confound in Single-Clip
-  Optical ENF Video Forensics.* Submitted to *IEEE Signal Processing Letters*
-  (SPL). Preprint: `arXiv:XXXX.XXXXX` _(to be added)_.
+  Optical ENF Video Forensics.* Preprint: arXiv:2610.20549.
 
 > The arXiv IDs and submission status above are placeholders; they are filled in
 > once the preprints are live.
@@ -79,20 +77,20 @@ Each dataset remains under its own licence and is not redistributed here.
 
 ## Citation
 
-```bibtex
-@article{wyton2026framerate,
-  title   = {Frame Rate, Not the Grid: A Confound in Single-Clip Optical ENF Video Forensics},
-  author  = {Wyton, Ryan and Rehman, Bacha},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
-}
-
 @article{wyton2026agentic,
   title   = {An Agentic ENF Framework for Forensic Video Authentication Against Generative AI},
   author  = {Wyton, Ryan and Rehman, Bacha},
-  year    = {2026},
-  note    = {In preparation}
+  journal = {arXiv preprint arXiv:2610.22440},
+  year    = {2026}
 }
+
+@article{wyton2026framerate,
+  title   = {Frame Rate, Not the Grid: A Confound in Single-Clip Optical ENF Video Forensics},
+  author  = {Wyton, Ryan and Rehman, Bacha},
+  journal = {arXiv preprint arXiv:2610.20549},
+  year    = {2026}
+}
+
 ```
 
 ## License
